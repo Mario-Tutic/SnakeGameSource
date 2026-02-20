@@ -1,4 +1,4 @@
-# SnakeGameSource
+# Snake Game
 
 Snake game is built using **C language** during my second semester as part of the *Programming 2* course. It is a **console-based game**.
 
